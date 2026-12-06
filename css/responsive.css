@@ -1,0 +1,204 @@
+/* ==========================================================================
+   Medisky Group - Responsive Stylesheet
+   Separate responsive rules for Desktop, Tablet, and Mobile
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .mg-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .mg-hero-glass-card {
+    max-width: 560px;
+  }
+
+  .mg-about-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .mg-about-float-card {
+    right: 16px;
+    bottom: -18px;
+  }
+
+  .mg-chairman-card {
+    grid-template-columns: 280px 1fr;
+    gap: 32px;
+    padding: 32px;
+  }
+
+  .mg-media-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mg-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 960px) {
+  :root {
+    --mg-section-py: 72px;
+  }
+
+  .mg-topbar {
+    display: none;
+  }
+
+  .mg-menu-toggle {
+    display: inline-flex;
+  }
+
+  .mg-nav-actions .mg-btn {
+    display: none;
+  }
+
+  .mg-nav {
+    position: fixed;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--mg-border);
+    box-shadow: var(--mg-shadow-lg);
+    padding: 20px 24px 28px;
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
+  }
+
+  .mg-nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .mg-nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .mg-nav-link {
+    width: 100%;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border-radius: var(--mg-radius-sm);
+  }
+
+  .mg-dropdown {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: var(--mg-bg);
+    margin: 4px 0 8px 12px;
+    display: none;
+  }
+
+  .mg-nav-item.is-open > .mg-dropdown {
+    display: block;
+  }
+
+  .mg-verticals-grid,
+  .mg-leadership-grid,
+  .mg-brands-grid,
+  .mg-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mg-carousel-slide {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  .mg-chairman-card {
+    grid-template-columns: 1fr;
+  }
+
+  .mg-chairman-portrait {
+    max-width: 300px;
+  }
+
+  .mg-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --mg-section-py: 56px;
+  }
+
+  .mg-container {
+    padding: 0 18px;
+  }
+
+  .mg-hero {
+    min-height: auto;
+    padding: 64px 0 56px;
+  }
+
+  .mg-hero-ctas {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .mg-hero-ctas .mg-btn {
+    width: 100%;
+  }
+
+  .mg-vm-grid,
+  .mg-verticals-grid,
+  .mg-leadership-grid,
+  .mg-brands-grid,
+  .mg-stats-grid,
+  .mg-media-grid,
+  .mg-form-grid,
+  .mg-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mg-carousel-slide {
+    flex: 0 0 100%;
+  }
+
+  .mg-brands-toolbar {
+    justify-content: center;
+  }
+
+  .mg-filter-bar {
+    border-radius: var(--mg-radius-md);
+    justify-content: center;
+  }
+
+  .mg-about-float-card {
+    position: static;
+    margin-top: 16px;
+    max-width: 100%;
+  }
+
+  .mg-chairman-card,
+  .mg-contact-info-card,
+  .mg-form-card {
+    padding: 24px;
+  }
+
+  .mg-newsletter-form {
+    flex-direction: column;
+  }
+
+  .mg-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
